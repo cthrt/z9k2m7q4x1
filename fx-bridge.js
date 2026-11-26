@@ -6,11 +6,11 @@
         if (typeof bD === "undefined" || !bD || !(bD.h7 || bD.h6)) missing.push("bD.h7/h6");
         if (typeof bw === "undefined" || !bw) missing.push("bw");
         if (typeof ae === "undefined" || !ae) missing.push("ae");
-        if (typeof bB === "undefined" || !bB || !(bB.iC || bB.iB)) missing.push("bB.iC/iB");
+        if (typeof bB === "undefined" || !bB || !(bB.iD || bB.iC || bB.iB)) missing.push("bB.iD/iC/iB");
         if (typeof aS === "undefined" || !aS) missing.push("aS");
         if (typeof ad === "undefined" || !ad) missing.push("ad");
         if (typeof bP === "undefined" || !bP) missing.push("bP");
-        if (typeof b1 === "undefined" || !b1 || !b1.z || !(b1.aAs || b1.aAa)) missing.push("b1.z/(b1.aAs||b1.aAa)");
+        if (typeof b1 === "undefined" || !b1 || !b1.z || !(b1.aBA || b1.aAs || b1.aAa)) missing.push("b1.z/(b1.aBA||b1.aAs||b1.aAa)");
         if (typeof bi === "undefined" || !bi || (typeof bi.eq !== "function" && typeof bi.ep !== "function")) missing.push("bi.eq/ep");
         if (typeof aF === "undefined" || !aF) missing.push("aF");
         if (typeof bg === "undefined" || !bg) missing.push("bg");
@@ -31,49 +31,49 @@
 
             const o = {
     get bI() { return aE.fi },
-    get cF() { return aE.l4 },
+    get cF() { return aE.l9 !== undefined ? aE.l9 : aE.l4 },
     get co() { return aE.fV },
-    get kg() { return aE.lO },
+    get kg() { return aE.lT !== undefined ? aE.lT : aE.lO },
     get ke() { return aE.hu },
-    get fW() { return aE.lM },
-    get fS() { return aE.oA },
-    get db() { return aE.iA },
+    get fW() { return aE.lR !== undefined ? aE.lR : aE.lM },
+    get fS() { return aE.a8n !== undefined ? aE.a8n : (aE.oA !== undefined ? aE.oA : 512) },
+    get db() { return aE.iB !== undefined ? aE.iB : aE.iA },
     get x1() { return aE.a3w },
-    get fT() { return aE.a1B }
+    get fT() { return aE.hu !== undefined ? aE.hu : aE.a1B }
 };
 const eF = {
     get aOq() { return ah.hR },
     get fQ() { return ah.hZ },
     get fa() { return ah.hn },
-    get hu() { return ah.ng },
-    get eG() { return ah.jc },
-    get eJ() { return ah.je },
-    get eH() { return ah.jd },
-    get eK() { return ah.jf }
+    get hu() { return ah.nl !== undefined ? ah.nl : ah.ng },
+    get eG() { return ah.jh !== undefined ? ah.jh : ah.jc },
+    get eJ() { return ah.jj !== undefined ? ah.jj : ah.je },
+    get eH() { return ah.ji !== undefined ? ah.ji : ah.jd },
+    get eK() { return ah.jk !== undefined ? ah.jk : ah.jf }
 };
-const w = { cO: { iT: (...args) => bD.h7.hx(...args), iV: (...args) => bD.h7.hy(...args), jD: (...args) => bD.h7.nE(...args) } };
-const jG = { jH: (...args) => bw.fe(...args), aQO: (...args) => bw.iI(...args), aQP: (...args) => bw.iL(...args) };
-const lF = { cY: (...args) => ae.kP(...args), cL: (...args) => ae.ho(...args), ca: (...args) => ae.gs(...args) };
-const pH = { a2J: { a7g: (...args) => bB.iC.iJ(...args), a7e: (...args) => bB.iC.s7(...args), aKX: (...args) => bB.iC.iD(...args) } };
-const kX = { a7h: (...args) => aS.iG(...args) };
+const w = { cO: { iT: (...args) => bD.h7.hx(...args), iV: (...args) => bD.h7.hy(...args), jD: (...args) => (bD.h7.nE || bD.h7.nH || (() => {}))(...args) } };
+const jG = { jH: (...args) => bw.fe(...args), aQO: (...args) => (bw.iJ || bw.iI)(...args), aQP: (...args) => (bw.iM || bw.iL)(...args) };
+const lF = { cY: (...args) => (ae.kU || ae.kP)(...args), cL: (...args) => ae.ho(...args), ca: (...args) => ae.gs(...args) };
+const pH = { a2J: { a7g: (...args) => (bB.iD ? bB.iD.iK(...args) : bB.iC.iJ(...args)), a7e: (...args) => (bB.iD ? bB.iD.s8(...args) : bB.iC.s7(...args)), aKX: (...args) => (bB.iD ? bB.iD.iE(...args) : bB.iC.iD(...args)) } };
+const kX = { a7h: (...args) => (typeof aS.iH === "function" ? aS.iH(...args) : aS.iG(...args)) };
 const ee = {
     get iH() { return ad.fn },
-    mR: (...args) => ad.a21(...args),
+    mR: (...args) => (ad.a23 || ad.a21)(...args),
     lb: (...args) => ad.fc(...args),
-    mQ: (...args) => ad.a1c(...args),
+    mQ: (...args) => (ad.a1h || ad.a1c)(...args),
     lZ: (...args) => ad.hL(...args),
     la: (...args) => ad.fd(...args),
-    wd: (...args) => ad.a25(...args),
-    we: (...args) => ad.a26(...args),
+    wd: (...args) => (ad.a2A || ad.a25)(...args),
+    we: (...args) => (ad.a2B || ad.a26)(...args),
     lV: (...args) => ad.fg(...args),
-    mU: (...args) => ad.kF(...args),
-    sV: (...args) => ad.a21(...args)
+    mU: (...args) => (ad.hL || ad.kF)(...args),
+    sV: (...args) => (ad.a23 || ad.a21)(...args)
 };
-const eN = { ed: (...args) => bP.g8(...args), aCm: (...args) => bP.jR(...args) };
-const f2 = { aw: { a5e: (...args) => b1.z.er(...args), get p4() { return b1.z.a5J }, aA7: (...args) => b1.z.a5p(...args) } };
-const dY = { get p5() { return bi.a49 == null ? null : { get ww() { return bi.a49.aMf } } }, hw: (...args) => bi.l1(...args) };
-const ar = aF, cQ = { get cl() { return bg.nc } }, p = { get eP() { return bV.fw }, get eQ() { return bV.fx }, get eR() { return bV.fR } };
-const __fxAttackHost = bB.iC, __fxAttackName = "iJ";
+const eN = { ed: (...args) => bP.g8(...args), aCm: (...args) => (bP.jW || bP.jR)(...args) };
+const f2 = { aw: { a5e: (...args) => b1.z.er(...args), get p4() { return b1.z.fJ !== undefined ? b1.z.fJ : b1.z.a5J }, aA7: (...args) => (b1.z.a63 || b1.z.a5p)(...args) } };
+const dY = { get p5() { return (bi.a4N || bi.a49) == null ? null : { get ww() { return bi.a4N ? bi.a4N.aNQ : bi.a49.aMf } } }, hw: (...args) => (typeof bi.l6 === "function" ? bi.l6(...args) : bi.l1(...args)) };
+const ar = aF, cQ = { get cl() { return bg.nh !== undefined ? bg.nh : bg.nc } }, p = { get eP() { return bV.fw }, get eQ() { return bV.fx }, get eR() { return bV.fR } };
+const __fxAttackHost = bB.iD || bB.iC, __fxAttackName = typeof bB.iD?.iK === "function" ? "iK" : "iJ";
 
             const __fxOriginalAttack=__fxAttackHost[__fxAttackName];__fxAttackHost[__fxAttackName]=function(amount,target,...args){const player=o.co,balance=Math.max(0,Math.floor(Number(eF.fa[player])||0)),result=__fxOriginalAttack.call(this,amount,target,...args);__fx.autoOpening.onAttackApplied?.({local:true,neutral:Number(target)===o.bI,attackerId:player,targetId:Number(target),amount:Number(amount),troops:Math.floor(balance*(Number(amount)+1)/1024),tick:(Number.isFinite(__fx.currentGameTick)?__fx.currentGameTick:0)+1});return result};
 const __fxHasBorderState=player=>Number.isInteger(player)&&player>=0&&player<o.bI&&eF.aOq!=null&&eF.aOq[player]!=null;
@@ -102,7 +102,7 @@ const __fxDecodedAutoSpawnState=__fx.autoSpawn.getState;__fx.autoSpawn.getState=
 
             const tickHost = bi;
             const tickName = typeof bi.eq === "function" ? "eq" : "ep";
-            const tickGetter = typeof bi.l1 === "function" ? () => bi.l1() : () => bi.l3();
+            const tickGetter = typeof bi.l6 === "function" ? () => bi.l6() : (typeof bi.l1 === "function" ? () => bi.l1() : () => bi.l3());
             const __fxOriginalTick = tickHost[tickName];
             tickHost[tickName] = function () {
                 const result = __fxOriginalTick.apply(this, arguments);
@@ -116,8 +116,8 @@ const __fxDecodedAutoSpawnState=__fx.autoSpawn.getState;__fx.autoSpawn.getState=
                 return result;
             };
 
-            const packetHost = b1.aAs || b1.aAa;
-            const packetName = packetHost && typeof packetHost.aMe === "function" ? "aMe" : "aM9";
+            const packetHost = b1.aBA || b1.aAs || b1.aAa;
+            const packetName = packetHost && typeof packetHost.aNP === "function" ? "aNP" : (packetHost && typeof packetHost.aMe === "function" ? "aMe" : "aM9");
             if (packetHost && typeof packetHost[packetName] === "function") {
                 const __fxOriginalDecode = packetHost[packetName];
                 packetHost[packetName] = function (...args) {
